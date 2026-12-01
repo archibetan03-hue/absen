@@ -1,0 +1,9 @@
+
+{
+  "name": "Kontrol Kebiasaan",
+  "short_name": "Kebiasaan",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef1f5",
+  "theme_color": "#222222"
+}

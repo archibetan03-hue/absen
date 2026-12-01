@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontrol Kebiasaan Desember 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Kontrol Kebiasaan</h1>
+        <h2>Desember 2026</h2>
+
+        <p class="subtitle">
+            Catat dan kendalikan kebiasaan burukmu setiap hari.
+        </p>
+
+        <div class="info">
+            <div class="box">
+                <h3 id="badCount">0</h3>
+                <p>Hari Bertanda Merah</p>
+            </div>
+
+            <div class="box">
+                <h3 id="goodCount">0</h3>
+                <p>Hari Tanpa Tanda</p>
+            </div>
+        </div>
+
+        <div class="legend">
+            <span class="red"></span> Kebiasaan dilakukan
+            <span class="empty"></span> Tidak dilakukan
+        </div>
+
+        <div class="calendar">
+            <div class="day">Min</div>
+            <div class="day">Sen</div>
+            <div class="day">Sel</div>
+            <div class="day">Rab</div>
+            <div class="day">Kam</div>
+            <div class="day">Jum</div>
+            <div class="day">Sab</div>
+
+            <div id="calendarDays" class="calendar-days"></div>
+        </div>
+
+        <p id="message">Pilih tanggal untuk memberi tanda.</p>
+
+        <button onclick="resetCalendar()">Reset Semua Tanda</button>
+
+        <footer>
+            <p>Disiplin dimulai dari diri sendiri.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+}
+</script>
+</body>
+</html>
